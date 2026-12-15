@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Model 2 — paper trading dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:1100px;margin:0 auto;padding:24px;
+     background:#0f1115;color:#e6e6e6}
+h1{font-size:22px} h2{font-size:17px;margin-top:36px;color:#9aa}
+nav a{color:#6cf;margin-right:16px;text-decoration:none} nav a:hover{text-decoration:underline}
+.cards{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0}
+.card{background:#1a1d24;border-radius:8px;padding:14px 18px;min-width:140px}
+.card .v{font-size:20px;font-weight:600} .card .l{font-size:12px;color:#9aa;text-transform:uppercase}
+.pos{color:#5f5} .neg{color:#f66}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+th,td{text-align:right;padding:6px 8px;border-bottom:1px solid #2a2e38} th{color:#9aa;font-weight:500}
+th:first-child,td:first-child{text-align:left}
+.footer{color:#666;font-size:12px;margin-top:40px}
+canvas{max-height:360px}
+</style></head><body>
+<nav><a href="index.html">Comparison</a><a href="trend_break.html">trend_break</a>
+<a href="half_t1.html">half_t1</a><a href="atr_trail.html">atr_trail</a></nav>
+<h1>Model 2 — paper trading dashboard</h1>
+<h2>All variants</h2><table>
+<tr><th>Variant</th><th>Equity</th><th>Realized P&amp;L</th><th>Win rate</th><th>Avg R</th><th>Entries</th><th>Drawdown</th></tr>
+<tr><td>trend_break</td><td>Rs 10,082,937</td><td>Rs 0</td><td>-</td><td>-</td><td>11</td><td>0.0%</td></tr><tr><td>half_t1</td><td>Rs 10,087,331</td><td>Rs 16,202</td><td>100.00%</td><td>0.74R</td><td>11</td><td>0.0%</td></tr><tr><td>atr_trail</td><td>Rs 10,082,937</td><td>Rs 0</td><td>-</td><td>-</td><td>11</td><td>0.0%</td></tr></table>
+<h2>Equity curves</h2><canvas id="eq"></canvas>
+<div class="footer">Updated 2026-12-15 15:02 IST &middot; Model 2 paper trading (no real money) &middot;
+Rs 10,000,000 per variant, independent virtual accounts</div>
+<script>
+new Chart(document.getElementById('eq'), {type:'line',
+  data:{labels:["2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14"], datasets:[{"label": "trend_break", "data": [10011572.34, 10008704.47, 10071652.29, 10082936.68], "borderColor": "#6cf", "tension": 0.1, "pointRadius": 0, "spanGaps": true}, {"label": "half_t1", "data": [10011572.34, 10008704.47, 10071652.29, 10087330.68], "borderColor": "#fc6", "tension": 0.1, "pointRadius": 0, "spanGaps": true}, {"label": "atr_trail", "data": [10011572.34, 10008704.47, 10071652.29, 10082936.68], "borderColor": "#9f6", "tension": 0.1, "pointRadius": 0, "spanGaps": true}]},
+  options:{scales:{y:{ticks:{color:'#9aa'}},x:{ticks:{color:'#9aa',maxTicksLimit:12}}},
+           plugins:{legend:{labels:{color:'#ccc'}}}}});</script>
+</body></html>
