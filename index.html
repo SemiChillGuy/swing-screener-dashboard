@@ -23,13 +23,13 @@ canvas{max-height:360px}
 <h1>Model 2 — paper trading dashboard</h1>
 <h2>All variants</h2><table>
 <tr><th>Variant</th><th>Equity</th><th>Realized P&amp;L</th><th>Win rate</th><th>Avg R</th><th>Entries</th><th>Drawdown</th></tr>
-<tr><td>trend_break</td><td>Rs 10,102,937</td><td>Rs -96,357</td><td>0.00%</td><td>-0.57R</td><td>19</td><td>-0.2%</td></tr><tr><td>half_t1</td><td>Rs 10,135,140</td><td>Rs -45,466</td><td>25.00%</td><td>-0.20R</td><td>19</td><td>-0.1%</td></tr><tr><td>atr_trail</td><td>Rs 10,076,514</td><td>Rs -64,139</td><td>0.00%</td><td>-1.17R</td><td>19</td><td>-0.1%</td></tr></table>
+<tr><td>trend_break</td><td>Rs 10,143,452</td><td>Rs -96,357</td><td>0.00%</td><td>-0.57R</td><td>20</td><td>0.0%</td></tr><tr><td>half_t1</td><td>Rs 10,168,134</td><td>Rs -45,466</td><td>25.00%</td><td>-0.20R</td><td>20</td><td>0.0%</td></tr><tr><td>atr_trail</td><td>Rs 10,118,051</td><td>Rs -93,183</td><td>0.00%</td><td>-1.04R</td><td>20</td><td>0.0%</td></tr></table>
 <h2>Equity curves</h2><canvas id="eq"></canvas>
-<div class="footer">Updated 2026-12-22 15:40 IST &middot; Model 2 paper trading (no real money) &middot;
+<div class="footer">Updated 2026-12-23 15:40 IST &middot; Model 2 paper trading (no real money) &middot;
 Rs 10,000,000 per variant, independent virtual accounts</div>
 <script>
 new Chart(document.getElementById('eq'), {type:'line',
-  data:{labels:["2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"], datasets:[{"label": "trend_break", "data": [10011572.34, 10008704.47, 10071652.29, 10082936.68, 10085883.51, 10021081.81, 10064741.85, 10109105.93, 10119581.89, 10102936.81], "borderColor": "#6cf", "tension": 0.1, "pointRadius": 0, "spanGaps": true}, {"label": "half_t1", "data": [10011572.34, 10008704.47, 10071652.29, 10087330.68, 10091223.91, 10039722.51, 10091257.95, 10136602.23, 10150634.99, 10135139.91], "borderColor": "#fc6", "tension": 0.1, "pointRadius": 0, "spanGaps": true}, {"label": "atr_trail", "data": [10011572.34, 10008704.47, 10071652.29, 10082936.68, 10085883.51, 10008788.31, 10039455.95, 10083820.03, 10089775.99, 10076513.71], "borderColor": "#9f6", "tension": 0.1, "pointRadius": 0, "spanGaps": true}]},
+  data:{labels:["2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"], datasets:[{"label": "trend_break", "data": [10011572.34, 10008704.47, 10071652.29, 10082936.68, 10085883.51, 10021081.81, 10064741.85, 10109105.93, 10119581.89, 10102936.81, 10143451.95], "borderColor": "#6cf", "tension": 0.1, "pointRadius": 0, "spanGaps": true}, {"label": "half_t1", "data": [10011572.34, 10008704.47, 10071652.29, 10087330.68, 10091223.91, 10039722.51, 10091257.95, 10136602.23, 10150634.99, 10135139.91, 10168134.05], "borderColor": "#fc6", "tension": 0.1, "pointRadius": 0, "spanGaps": true}, {"label": "atr_trail", "data": [10011572.34, 10008704.47, 10071652.29, 10082936.68, 10085883.51, 10008788.31, 10039455.95, 10083820.03, 10089775.99, 10076513.71, 10118050.95], "borderColor": "#9f6", "tension": 0.1, "pointRadius": 0, "spanGaps": true}]},
   options:{scales:{y:{ticks:{color:'#9aa'}},x:{ticks:{color:'#9aa',maxTicksLimit:12}}},
            plugins:{legend:{labels:{color:'#ccc'}}}}});</script>
 </body></html>
